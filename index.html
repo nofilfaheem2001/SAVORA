@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAVORA | A World of Flavours</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./bootstrap-4.4.1-dist/bootstrap-4.4.1-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header class="head">
+        <!-- LOGO -->
+        <a class="navbar-brand" href="index.html">
+            <img src="./images/SAVORA.png" alt="SAVORA">
+        </a>
+        <!-- HAMBURGER BUTTON -->
+        <button class="menu-toggle" id="menuToggle" onclick="myFunction()" aria-label="Toggle navigation"
+            aria-expanded="false">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        <!-- NAVIGATION -->
+        <nav class="topnav" id="myTopnav">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <!-- HERO-SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>
+                Experience the Art of
+                <span>Fine Dining</span>
+            </h1>
+            <p>
+                Discover a world of exceptional flavours,
+                delicious cuisine and unforgettable dining
+                experiences at SAVORA.
+            </p>
+            <div class="hero-buttons">
+                <a href="menu.html" class="btn-menu">
+                    Explore Our Menu
+                </a>
+                <a href="#reservation" class="btn-book">
+                    Book a Table
+                </a>
+            </div>
+        </div>
+    </section>
+    <!-- POPULAR-DISHES -->
+    <section class="popular-dishes">
+        <div class="section-heading">
+            <h2>Our Popular Dishes</h2>
+            <p>Discover some of our most loved flavours.</p>
+        </div>
+        <div class="dish-container">
+            <div class="dish-card">
+                <img src="./IMAGES/menu/Grilled Steak.png" alt="Grilled Steak">
+                <div class="dish-info">
+                    <h3>Grilled Steak</h3>
+                    <p>Juicy grilled steak served with fresh vegetables.</p>
+                    <h4>Rs. 2,500</h4>
+                    <a href="menu.html">Order Now</a>
+                </div>
+            </div>
+
+            <div class="dish-card">
+                <img src="./IMAGES/menu/Creamy  Alfredo Pasta.png" alt="Alfredo Pasta">
+                <div class="dish-info">
+                    <h3>Creamy Alfredo Pasta</h3>
+                    <p>Rich and creamy pasta with a delicious flavour.</p>
+                    <h4>Rs. 1,450</h4>
+                    <a href="menu.html">Order Now</a>
+                </div>
+            </div>
+
+            <div class="dish-card">
+                <img src="./IMAGES/menu/Chicken-Biryani.jpg" alt="Chicken Biryani">
+                <div class="dish-info">
+                    <h3>Chicken Biryani</h3>
+                    <p>Traditional aromatic rice with spicy chicken.</p>
+                    <h4>Rs. 950</h4>
+                    <a href="menu.html">Order Now</a>
+                </div>
+            </div>
+
+            <div class="dish-card">
+                <img src="./IMAGES/menu/Grilled Salmon.png" alt="Grilled Salmon">
+                <div class="dish-info">
+                    <h3>Grilled Salmon</h3>
+                    <p>Fresh salmon served with seasonal vegetables.</p>
+                    <h4>Rs. 2,200</h4>
+                    <a href="menu.html">Order Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ABOUT SAVORA -->
+    <section class="about-section">
+        <div class="about-image">
+            <img src="./IMAGES/section4.jpg" alt="SAVORA Restaurant Interior">
+        </div>
+        <div class="about-content">
+            <span>ABOUT SAVORA</span>
+            <h2>Where Every Meal Becomes a Memory</h2>
+            <p>
+                Welcome to SAVORA, where passion for food meets
+                exceptional dining. We bring together flavours from
+                around the world, prepared with fresh ingredients
+                and served with care.
+            </p>
+            <p>
+                From traditional favourites to international
+                delicacies, every dish is crafted to make your
+                dining experience truly unforgettable.
+            </p>
+            <a href="about.html">Discover More</a>
+        </div>
+    </section>
+    <section class="reservation-section" id="reservation">
+        <div class="reservation-heading">
+            <span>BOOK YOUR EXPERIENCE</span>
+            <h2>Reserve Your Table</h2>
+            <p>Join us for an unforgettable dining experience.</p>
+        </div>
+        <form id="reservationForm">
+            <div class="reservation-inputs">
+                <input type="text" id="name" placeholder="Full Name" required>
+                <input type="email" id="email" placeholder="Email Address" required>
+                <input type="tel" id="phone" placeholder="Phone Number" required>
+                <input type="date" id="date" required>
+                <select id="time" required>
+                    <option value="">Select Time</option>
+                    <option>12:00 PM</option>
+                    <option>1:00 PM</option>
+                    <option>2:00 PM</option>
+                    <option>6:00 PM</option>
+                    <option>7:00 PM</option>
+                    <option>8:00 PM</option>
+                    <option>9:00 PM</option>
+                </select>
+
+                <select id="guests" required>
+                    <option value="">Number of Guests</option>
+                    <option>1 Guest</option>
+                    <option>2 Guests</option>
+                    <option>3 Guests</option>
+                    <option>4 Guests</option>
+                    <option>5 Guests</option>
+                    <option>6 Guests</option>
+                </select>
+            </div>
+            <textarea id="message" placeholder="Special Requests (Optional)"></textarea>
+            <button type="submit">Book Your Table</button>
+            <p id="formMessage"></p>
+        </form>
+    </section>
+    <!-- GALERY SECTION -->
+
+<section class="gallery-section" id="gallery">
+
+    <div class="gallery-heading">
+        <span>OUR GALLERY</span>
+        <h2>A Glimpse of SAVORA</h2>
+        <p>Explore our food, atmosphere and dining experience.</p>
+    </div>
+
+    <div class="gallery-container">
+
+        <div class="gallery-item">
+            <img src="./IMAGES/GALLERY-SECTION/R1.jpg" alt="Restaurant Interior">
+            <div class="gallery-overlay">
+                <h3>Elegant Dining</h3>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="./IMAGES/GALLERY-SECTION/F1.jpg" alt="Grilled Steak">
+            <div class="gallery-overlay">
+                <h3>Delicious Flavours</h3>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="./IMAGES/GALLERY-SECTION/R2.jpg" alt="Table Setting">
+            <div class="gallery-overlay">
+                <h3>Perfect Ambience</h3>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="./IMAGES/GALLERY-SECTION/F2.jpg" alt="Alfredo Pasta">
+            <div class="gallery-overlay">
+                <h3>Freshly Prepared</h3>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="./IMAGES/GALLERY-SECTION/R3.jpg" alt="Restaurant Dining Room">
+            <div class="gallery-overlay">
+                <h3>Luxury Experience</h3>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="./IMAGES/GALLERY-SECTION/F3.jpg" alt="Chocolate Dessert">
+            <div class="gallery-overlay">
+                <h3>Sweet Moments</h3>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT-INFORMATION-SECTION -->
+
+<section class="contact-section" id="contact">
+
+    <div class="contact-heading">
+        <span>GET IN TOUCH</span>
+        <h2>Contact SAVORA</h2>
+        <p>We would love to hear from you.</p>
+    </div>
+
+    <div class="contact-container">
+
+        <div class="contact-box">
+            <h3>Our Location</h3>
+            <p>Karachi, Pakistan</p>
+        </div>
+
+        <div class="contact-box">
+            <h3>Phone Number</h3>
+            <p>+92 300 1234567</p>
+        </div>
+
+        <div class="contact-box">
+            <h3>Email Address</h3>
+            <p>info@savora.com</p>
+        </div>
+
+        <div class="contact-box">
+            <h3>Opening Hours</h3>
+            <p>Monday - Sunday</p>
+            <p>12:00 PM - 11:00 PM</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- BRAND -->
+        <div class="footer-box">
+            <h2>SAVORA</h2>
+            <h4>A World of Flavours</h4>
+
+            <p>
+                Experience exceptional flavours,
+                delicious cuisine and unforgettable
+                dining moments with us.
+            </p>
+        </div>
+
+        <!-- QUICK LINKS -->
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="menu.html">Our Menu</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="index.html#reservation">Reservations</a>
+        </div>
+
+        <!-- CONTACT -->
+        <div class="footer-box">
+            <h3>Contact Us</h3>
+
+            <p>Karachi, Pakistan</p>
+            <p>+92 300 1234567</p>
+            <p>info@savora.com</p>
+        </div>
+
+        <!-- OPENING HOURS -->
+        <div class="footer-box">
+            <h3>Opening Hours</h3>
+
+            <p>Monday - Sunday</p>
+            <p>12:00 PM - 11:00 PM</p>
+
+            <h3>Follow Us</h3>
+
+            <div class="social-links">
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">YouTube</a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 SAVORA. All Rights Reserved.</p>
+    </div>
+
+</footer>
+
+
+
+
+
+
+
+    <!-- JAVASCRIPT -->
+    <script src="./script.js"></script>
+</body>
+</html>
